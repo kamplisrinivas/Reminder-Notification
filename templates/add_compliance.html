@@ -1,0 +1,15 @@
+{% extends 'base.html' %}
+{% block content %}
+<h2>Add Compliance</h2>
+<form method="POST">
+  {{ form.hidden_tag() }}
+  <p>{{ form.act_name.label }}<br>{{ form.act_name(size=40) }}</p>
+  <p>{{ form.return_type.label }}<br>{{ form.return_type(size=40) }}</p>
+  <p>{{ form.form_name.label }}<br>{{ form.form_name(size=40) }}</p>
+  <p>{{ form.due_date.label }}<br>{{ form.due_date() }}</p>
+  <p>{{ form.department.label }}<br>{{ form.department(size=40) }}</p>
+  <p>{{ form.reminder_days.label }}<br>{{ form.reminder_days() }}</p>
+  <p>{{ form.email_recipients.label }}<br>{{ form.email_recipients(size=60) }}</p>
+  <p>{{ form.submit() }}</p>
+</form>
+{% endblock %}

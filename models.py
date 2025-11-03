@@ -1,10 +1,7 @@
 from flask_sqlalchemy import SQLAlchemy
 
-# Don't import db from app here
-# db is imported in app.py and passed after initialization
-
-# Models will be imported in app.py after db is initialized
-# db is already initialized there
+# db will be imported from app
+from app import db
 
 class Compliance(db.Model):
     __tablename__ = 'compliances'
